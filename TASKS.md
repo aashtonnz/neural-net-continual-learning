@@ -4,7 +4,7 @@ Last updated: 2026-12-05 (UTC)
 Follows: task board v1.12 (ai-working-practices), changelog to entry 41
 
 ## Doing (at most 3)
-- T-4: Fresh-eyes review of the results and the write-up. First review done: two serious findings and several minor ones, all fixed. A second, fresh review of the fixed write-up is running.
+- T-4: Fresh-eyes review of the results and the write-up. Two reviews done; each found a serious omission in the write-up, now fixed. A third, fresh review of the fixed write-up is running.
 
 ## Waiting on you
 - None.
