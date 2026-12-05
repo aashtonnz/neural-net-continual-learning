@@ -6,7 +6,7 @@ The test ran on 5 December 2026 on a Colab T4 GPU, for one of the original's two
 
 1. **How much of the result is routing alone?** No baseline in the original has the router. This test adds two that do: a plain LoRA per task, and stored sentences in place of trained adapters for the two tasks whose training target is a fixed sentence or template.
 2. **Does the router leave near-miss prompts alone?** The original's topics are easy to tell apart. This test adds textbook medical questions and maths questions that ask for the answer, as multiple choice, and also counts where the router sends the same questions with no options.
-3. **Does the gate choose well?** The original reports only the option its gate picked. This test reports every option's test score.
+3. **Does the gate choose well?** The original reports each option's validation score but the test score of only the option its gate picked. This test reports every option's test score.
 
 | File | What it is |
 |---|---|
