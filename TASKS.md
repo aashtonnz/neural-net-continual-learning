@@ -1,7 +1,7 @@
 # Tasks
 
 Last updated: 2026-12-05 (UTC)
-Follows: task board v1.12 (ai-working-practices), changelog to entry 40
+Follows: task board v1.12 (ai-working-practices), changelog to entry 41
 
 ## Doing (at most 3)
 
