@@ -4,13 +4,15 @@ Last updated: 2026-12-05 (UTC)
 Follows: task board v1.12 (ai-working-practices), changelog to entry 41
 
 ## Doing (at most 3)
+- T-4: Fresh-eyes review of the results and the write-up. The reviewer is running; findings to be checked and fixed.
 
 ## Waiting on you
-- T-2: Run the test. Open `gpu_test_colab.ipynb` in Google Colab, choose a GPU runtime and Run all, then send back `routed_baselines_logs.zip`. Raised 2026-12-05.
+- None.
 
 ## Next (in order)
-- T-3: Check a sample of the saved outputs against the scorers by hand, then write FINDINGS.md from the logs.
-- T-4: Fresh-eyes review of the results and the write-up before they are shared.
+- T-5: If the test is run again, give the near-miss questions room to answer (they are cut off at 16 tokens) and count hint-template answers by their opening words, not by a question mark.
 
 ## Done (newest first)
+- T-3: Saved answers checked against the scorers by hand (`results/hand_check.md`); FINDINGS.md written. 2026-12-05.
+- T-2: Test run by the owner on a Colab T4 (4-bit, Qwen3-8B only, 3 seeds); logs in `results/gpu/`. 2026-12-05.
 - T-1: Test script written; reviewed by an independent reviewer, whose findings were fixed and the fixes checked again; runs end to end offline on a tiny random model. 2026-12-05.
